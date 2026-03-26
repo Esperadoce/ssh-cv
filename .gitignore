@@ -1,0 +1,4 @@
+.ssh/
+/data/
+ssh-cv
+*.exe
